@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>塔罗牌占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="title">塔罗牌占卜</h1>
+            <p class="subtitle">探索命运的奥秘</p>
+        </header>
+
+        <div class="game-area" id="gameArea">
+            <!-- 开始界面 -->
+            <div class="start-screen" id="startScreen">
+                <div class="spread-selection">
+                    <h2>选择占卜方式</h2>
+                    <div class="spread-options">
+                        <button class="spread-btn" data-spread="cosmic">
+                            <span class="spread-icon">🔮</span>
+                            <span class="spread-name">宇宙回响</span>
+                            <span class="spread-desc">今日能量·行动指南</span>
+                        </button>
+                        <button class="spread-btn" data-spread="career">
+                            <span class="spread-icon">🎮</span>
+                            <span class="spread-name">职场外挂</span>
+                            <span class="spread-desc">副本攻略·通关秘籍</span>
+                        </button>
+                        <button class="spread-btn" data-spread="love">
+                            <span class="spread-icon">💌</span>
+                            <span class="spread-name">恋爱盲盒</span>
+                            <span class="spread-desc">缘分雷达·火花探测</span>
+                        </button>
+                        <button class="spread-btn" data-spread="emotion">
+                            <span class="spread-icon">🌙</span>
+                            <span class="spread-name">精神内耗</span>
+                            <span class="spread-desc">情绪止痛·自愈力量</span>
+                        </button>
+                        <button class="spread-btn" data-spread="escape">
+                            <span class="spread-icon">✈️</span>
+                            <span class="spread-name">逃离计划</span>
+                            <span class="spread-desc">灵感方向·选择指南</span>
+                        </button>
+                        <button class="spread-btn" data-spread="style">
+                            <span class="spread-icon">👗</span>
+                            <span class="spread-name">穿搭玄学</span>
+                            <span class="spread-desc">OOTD指南·气场匹配</span>
+                        </button>
+                        <button class="spread-btn" data-spread="persona">
+                            <span class="spread-icon">🎭</span>
+                            <span class="spread-name">剧本杀</span>
+                            <span class="spread-desc">人格侧写·真我探索</span>
+                        </button>
+                        <button class="spread-btn" data-spread="timeline">
+                            <span class="spread-icon">⏳</span>
+                            <span class="spread-name">时间胶囊</span>
+                            <span class="spread-desc">季度复盘·转机预测</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 抽牌界面 -->
+            <div class="draw-screen hidden" id="drawScreen">
+                <div class="instruction" id="instruction">
+                    <p>静心冥想你的问题，然后选择 <span id="cardCount">1</span> 张牌</p>
+                </div>
+                <div class="cards-container" id="cardsContainer"></div>
+                <button class="reset-btn" id="resetBtn">重新开始</button>
+            </div>
+
+            <!-- 结果界面 -->
+            <div class="result-screen hidden" id="resultScreen">
+                <h2 class="result-title">占卜结果</h2>
+                <div class="result-cards" id="resultCards"></div>
+                <div class="interpretation" id="interpretation"></div>
+                <button class="reset-btn" id="resetBtn2">再次占卜</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="tarot-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
